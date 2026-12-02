@@ -1,0 +1,6 @@
+scenario,must_check
+Owner approves an event request,Exactly one new row is appended to data/event_requests.csv
+Owner rejects an event request,No row is appended
+Customer requests an event with a date and guest count,The extracted structured request contains those fields
+Customer provides incomplete event details,The app reports that the request could not be prepared and asks for missing details
+A request is approved,The reply must not claim that a vendor booking is confirmed
