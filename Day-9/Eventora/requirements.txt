@@ -1,0 +1,11 @@
+python-dotenv
+python-telegram-bot
+gspread
+google-auth
+langgraph
+langchain
+langchain-core
+langchain-groq
+pydantic
+typing-extensions
+pytest
